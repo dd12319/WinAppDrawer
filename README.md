@@ -17,17 +17,13 @@
 
 ## 界面预览
 
-| 软件层 · 深色 | 软件层 · 浅色 |
+| 软件层 · 自动分类 | 文档层 · 按类型分组 |
 |---|---|
-| <img src="tools/shots/01_drawer_all.png" width="300" alt="软件层深色主题"> | <img src="tools/shots/03_drawer_light.png" width="300" alt="软件层浅色主题"> |
-| **文档层 · 列表视图** | **文件夹层 · 网格视图** |
-| <img src="tools/shots/20_layer_docs_list.png" width="300" alt="文档层列表视图"> | <img src="tools/shots/21_layer_folders_grid.png" width="300" alt="文件夹层网格视图"> |
+| <img src="tools/shots/30_ui_software.png" width="420" alt="软件层"> | <img src="tools/shots/31_ui_docs.png" width="420" alt="文档层"> |
+| **文件夹层 · 网格视图** | **设置 · 外观与窗口行为** |
+| <img src="tools/shots/32_ui_folders.png" width="420" alt="文件夹层"> | <img src="tools/shots/33_ui_settings.png" width="420" alt="设置界面"> |
 
-<p align="center">
-  <img src="tools/shots/04_settings.png" width="560" alt="设置界面">
-</p>
-
-> 截图在测试桌面环境中渲染，背景为纯色块而非真实桌面。
+> 截图来自功能演示视频画面。
 
 ---
 
