@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# 虚拟环境
+.venv/
+venv/
+
+# 打包产物
+dist/
+build/
+
+# 运行时日志与诊断
+*.log
+diag.json
+
+# IDE
+.vscode/
+.idea/
+
+# 系统噪音
+Thumbs.db
+desktop.ini
+
+# 真机截图（含个人桌面/路径信息，不公开）
+tools/shots/05_manage.png
+tools/shots/10_live_window.png
+tools/shots/11_drawer_collapsed.png
+tools/shots/12_drawer_expanded.png
+tools/shots/13_real_window.png
